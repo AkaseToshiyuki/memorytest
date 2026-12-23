@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: MIT
+/* SPDX-License-Identifier: LicenseRef-MITNC-1.0
  * report.c - Report generation framework (text/JSON/Markdown)
  *
  * Split from monolithic common.c (2026-06-02).

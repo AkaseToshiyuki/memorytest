@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: MIT
+/* SPDX-License-Identifier: LicenseRef-MITNC-1.0
  * pmu.c - PMU / perf_event_open / hardware performance counters
  *          + pmu_measure_cache_latency() (PMU-based cache latency path)
  *

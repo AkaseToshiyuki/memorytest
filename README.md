@@ -168,5 +168,5 @@ The desktop additionally requires `packaging/requirements-desktop.txt`.
 
 ## 许可证
 
-项目使用 [MIT](LICENSE)。安装包附带 Qt、smartmontools 等依赖的许可与源码信息；
+项目使用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。安装包附带 Qt、smartmontools 等依赖的许可与源码信息；
 SMC 数据参考的归属见 [Stats-MIT.txt](packaging/Stats-MIT.txt)。

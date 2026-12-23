@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: MIT
+/* SPDX-License-Identifier: LicenseRef-MITNC-1.0
  * detect.c - Hardware detection: cache / arch / memory channels / CPU freq / CPU model / NUMA
  *
  * Split from monolithic common.c (2026-06-02).

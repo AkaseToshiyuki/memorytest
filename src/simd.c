@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: MIT
+/* SPDX-License-Identifier: LicenseRef-MITNC-1.0
  * simd.c - SIMD/Vectorization capability detection (SSE/AVX/NEON/SVE)
  *
  * Split from monolithic common.c (2026-06-02).

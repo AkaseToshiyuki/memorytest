@@ -12,7 +12,7 @@ def license_files(root=ROOT):
     if directory.is_dir():
         return sorted((str(path.relative_to(directory)), path) for path in directory.rglob("*")
                       if path.is_file() and not path.is_symlink())
-    return [(name, path) for name, path in (("MemoryTest · MIT", root / "LICENSE"),
+    return [(name, path) for name, path in (("MemoryTest · MITNC-1.0", root / "LICENSE"),
             ("Stats · MIT", root / "packaging/Stats-MIT.txt")) if path.is_file()]
 
 

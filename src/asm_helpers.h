@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: MIT
+/* SPDX-License-Identifier: LicenseRef-MITNC-1.0
  * asm_helpers.h - Inline asm primitives for low-overhead benchmarking
  *
  * The benchmark suite measures latencies in the 1-100ns range, so the

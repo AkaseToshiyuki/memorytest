@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: MIT
+/* SPDX-License-Identifier: LicenseRef-MITNC-1.0
  * platform.h - Cross-platform runtime detection (arch / simd / cache / mem / freq / pmu)
  *
  * Replaces compile-time-only SIMD detection in common.h. Detects at runtime

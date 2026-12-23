@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: MIT
+/* SPDX-License-Identifier: LicenseRef-MITNC-1.0
  * latency.c - Cache latency measurement (timing-based fallback + unified dispatcher)
  *
  * measure_cache_latency() tries PMU first (pmu_measure_cache_latency in pmu.c),

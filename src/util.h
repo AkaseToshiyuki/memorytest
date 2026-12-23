@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: MIT
+/* SPDX-License-Identifier: LicenseRef-MITNC-1.0
  * util.h - Sudo credentials & misc utilities (header)
  *
  * Safe sudo password handling:

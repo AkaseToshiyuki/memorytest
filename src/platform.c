@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: MIT
+/* SPDX-License-Identifier: LicenseRef-MITNC-1.0
  * platform.c - Cross-platform runtime detection
  *
  * Detects architecture / SIMD / cache / mem-channels / CPU-freq / PMU at

@@ -95,7 +95,7 @@ def collect_licenses(directory):
             notices = Path(compiler).resolve().parent.parent / "share/licenses"
             if notices.is_dir():
                 shutil.copytree(notices, directory / "Windows-toolchain", symlinks=False)
-    shutil.copy2(ROOT / "LICENSE", directory / "MemoryTest-MIT.txt")
+    shutil.copy2(ROOT / "LICENSE", directory / "MemoryTest-MITNC-1.0.txt")
     shutil.copy2(ROOT / "packaging/Stats-MIT.txt", directory / "Stats-MIT.txt")
     for name in ["PySide6-Essentials", "shiboken6", "psutil", "pyinstaller"]:
         distribution = importlib.metadata.distribution(name)
@@ -214,7 +214,7 @@ def rpm(staging, artifacts):
     payload = staging / "deb"
     spec.write_text(
         f"Name: memorytest\nVersion: {VERSION}\nRelease: 1\nSummary: Native CPU and memory diagnostic desktop\n"
-        f"License: MIT AND LGPL-3.0-only\nBuildArch: {arch}\nAutoReqProv: no\n"
+        f"License: LicenseRef-MITNC-1.0 AND MIT AND LGPL-3.0-only\nBuildArch: {arch}\nAutoReqProv: no\n"
         f"Requires: glibc >= {platform.libc_ver()[1]}\nRequires: libGL.so.1()(64bit), libEGL.so.1()(64bit)\n"
         "%global __os_install_post %{nil}\n%global debug_package %{nil}\n%global _build_id_links none\n"
         "%description\nLocal diagnostic reports and fixed-workload ComputeMark v2 scoring.\n"

@@ -294,7 +294,7 @@ MESSAGES = {
     "cancel": ("取消", "Cancel"), "stop": ("停止", "Stop"), "start": ("开始", "Start"),
     "open_report": ("查看报告", "Open report"), "open_folder": ("打开目录", "Open folder"),
     "open_log": ("查看原始日志", "Open raw log"), "choose": ("选择…", "Choose…"),
-    "licenses": ("开源许可", "Open-source licenses"),
+    "licenses": ("许可证", "Licenses"),
     "tools": ("小工具", "Tools"),
     "all_sensors": ("显示／隐藏全部传感器", "Show / hide all sensors"),
     "numbered_zone": ("{name} {number}", "{name} {number}"),

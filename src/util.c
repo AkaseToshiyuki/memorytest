@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: MIT
+/* SPDX-License-Identifier: LicenseRef-MITNC-1.0
  * util.c - Sudo credential management & misc utilities
  *
  * Split from monolithic common.c (2026-06-02). Rewritten 2026-06-04 for
